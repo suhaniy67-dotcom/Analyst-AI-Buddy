@@ -65,3 +65,5 @@ This is a collaborative project.
 
 **Suhani**
 - **GitHub:** [github.com/suhaniy67-dotcom](https://github.com/suhaniy67-dotcom)
+- ## Screenshots
+![Analyst](image.png)
